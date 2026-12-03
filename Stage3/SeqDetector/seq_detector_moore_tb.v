@@ -2,7 +2,7 @@
 `default_nettype none
 
 /*
-Testbench checks that the desing fulfills these requirements:
+Testbench checks that the design fulfills these requirements:
 1. Timing and width: after 1011, detected is high for exactly one clock after final 1 and only for that clock.
 2. No false detection. Iterating through all 10-bit values to spot edge cases, with only detection if last 4 bits are 1011.
 3. No "start over" on a wrong bit.
